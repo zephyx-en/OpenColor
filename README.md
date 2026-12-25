@@ -3,6 +3,9 @@
 A small macOS color picker that lives in your menu bar. Pick any color on your screen, or hold a real object
 against your MacBook and measure its color with the light sensor. The camera stays off.
 
+<img width="1280" height="640" alt="cover-1280x640 (2)" src="https://github.com/user-attachments/assets/56e6107e-0d86-472d-89d7-9130a515af34" />
+
+
 ## Features
 
 - Live screen inspector: a magnifier and color codes follow your pointer, click to save
