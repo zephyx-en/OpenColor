@@ -61,7 +61,7 @@ OpenColor is based on [nocamera](https://github.com/os6/nocamera) by [Cody Colli
 ## How it was made
 
 I came up with OpenColor's direction, made the design decisions and tested it on my MacBook.
-Some of the code was written with Claude, Anthropic's AI, building on Cody Collier's nocamera. Most of the software was still made with humans. 
+Much of the code was written with Claude, Anthropic's AI, building on Cody Collier's nocamera.  
 
 ## License
 
