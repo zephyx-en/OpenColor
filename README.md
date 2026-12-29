@@ -70,6 +70,7 @@ macOS will ask for Screen Recording permission again after a rebuild. If you dow
 - Measuring reads the sensor through private, undocumented Apple APIs, so a macOS update could break it.
 - The app can't be distributed on the Mac App Store.
 - Measured colors are estimates. Shiny, curved or very dark objects read poorly. Screen picking is exact to the pixel, converted to sRGB.
+- This app is NOT notarized or signed by Apple for the current moment.
 
 ## Credits
 
