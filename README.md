@@ -6,6 +6,12 @@ against your MacBook and measure its color with the light sensor. The camera sta
 <img width="1280" height="640" alt="cover-1280x640 (2)" src="https://github.com/user-attachments/assets/56e6107e-0d86-472d-89d7-9130a515af34" />
 
 
+## Download
+
+[⬇️ Download SOURCE-DOWNLOAD.zip](https://github.com/zephyx-en/OpenColor/archive/refs/heads/main.zip)
+
+This ZIP contains the source project. To build OpenColor, unzip it and follow the installation steps below.
+
 ## Features
 
 - Live screen inspector: a magnifier and color codes follow your pointer, click to save
