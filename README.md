@@ -39,11 +39,12 @@ sh make-app.sh
 This builds the app on your Mac and puts it in Applications. 
 
 2.
-You could also another method command after downloading the source file and dragging make-app.sh after sh. Here is what it should look like:
+You could also use another method after downloading the source file. You type "sh " (leave a space left over on purpose) and dragging make-app.sh after sh. Here is what it should look like:
 
 ```
 sh /Users/yourname/Downloads/OpenColor-main/make-app.sh
 ```
+This builds the app and puts it into your application folder. This is the method I used when downloading the finished OpenColor v1 version.
 
 ## Update
 
