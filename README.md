@@ -8,7 +8,7 @@ against your MacBook and measure its color with the light sensor. The camera sta
 
 ## Download
 
-[⬇️ Download SOURCE-DOWNLOAD.zip](https://github.com/zephyx-en/OpenColor/archive/refs/heads/main.zip)
+[Download SOURCE-DOWNLOAD.zip](https://github.com/zephyx-en/OpenColor/archive/refs/heads/main.zip)
 
 This ZIP contains the source project. To build OpenColor, unzip it and follow the installation steps below.
 
