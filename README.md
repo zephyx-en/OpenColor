@@ -33,7 +33,11 @@ cd OpenColor
 sh make-app.sh
 ```
 
-This builds the app on your Mac and puts it in Applications.
+This builds the app on your Mac and puts it in Applications. You could also try the following command after downloading the source file and dragging make-app.sh after sh. Here is what it should look like:
+
+```
+sh /Users/yourname/Downloads/OpenColor-main/make-app.sh
+```
 
 ## Update
 
@@ -43,7 +47,7 @@ In the folder you cloned:
 git pull
 sh make-app.sh
 ```
-
+You could also update it via the app.
 macOS will ask for Screen Recording permission again after a rebuild. If you downloaded a ZIP instead, get the new one from [Releases](https://github.com/zephyx-en/OpenColor/releases) and run `sh make-app.sh` in it.
 
 ## Requirements
